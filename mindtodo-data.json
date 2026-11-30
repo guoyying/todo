@@ -3085,6 +3085,21 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1794280568144"
+    },
+    {
+      "id": "mx32ncgiqg9wb",
+      "type": "task",
+      "content": "较场西和东晓端口告警取消抑制",
+      "createdAt": "2026-11-30T09:34:34.194Z",
+      "updatedAt": "2026-11-30T09:34:34.194Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1794280568144"
     }
   ],
   "taskLists": [
@@ -6617,6 +6632,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-11-30T00:45:51.085Z"
+    "lastSync": "2026-11-30T06:26:11.047Z"
   }
 }
