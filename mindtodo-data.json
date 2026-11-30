@@ -3102,21 +3102,6 @@
       "listId": "list_1794280568144"
     },
     {
-      "id": "mwyfnl5ykejh5",
-      "type": "task",
-      "content": "退网爬虫",
-      "createdAt": "2026-11-27T03:39:49.606Z",
-      "updatedAt": "2026-11-30T00:44:28.072Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1794280568144"
-    },
-    {
       "id": "mwyfnpom4r0rk",
       "type": "task",
       "content": "写周报",
@@ -3184,7 +3169,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1793583076464",
+  "currentListId": "list_1794280568144",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6677,6 +6662,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-11-27T09:48:22.396Z"
+    "lastSync": "2026-11-30T00:44:44.358Z"
   }
 }
