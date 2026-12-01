@@ -2980,21 +2980,6 @@
       "listId": "list_1791867278425"
     },
     {
-      "id": "mwvtbtbgwdsxb",
-      "type": "task",
-      "content": "108的不能扫描的事情解决",
-      "createdAt": "2026-11-25T07:39:16.396Z",
-      "updatedAt": "2026-12-01T02:57:17.303Z",
-      "tags": [],
-      "done": true,
-      "doneAt": "2026-12-01T02:57:14.810Z",
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
-    },
-    {
       "id": "mwvtc1slc3ljn",
       "type": "task",
       "content": "让noc支撑下扫描器放通",
@@ -3053,21 +3038,6 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1794280568144"
-    },
-    {
-      "id": "mx4bj8irhpn59",
-      "type": "task",
-      "content": "今日中午的说话记录，写到那个teleagent里",
-      "createdAt": "2026-12-01T06:31:05.187Z",
-      "updatedAt": "2026-12-01T06:31:05.187Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
     }
   ],
   "taskLists": [
@@ -6607,6 +6577,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-01T06:31:30.734Z"
+    "lastSync": "2026-12-01T08:11:57.673Z"
   }
 }
