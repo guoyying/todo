@@ -3083,6 +3083,21 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1796088188689"
+    },
+    {
+      "id": "mx4bj8irhpn59",
+      "type": "task",
+      "content": "今日中午的说话记录，写到那个teleagent里",
+      "createdAt": "2026-12-01T06:31:05.187Z",
+      "updatedAt": "2026-12-01T06:31:05.187Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796088188689"
     }
   ],
   "taskLists": [
@@ -3129,7 +3144,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1794280568144",
+  "currentListId": "list_1796088188689",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6622,6 +6637,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-01T01:57:19.872Z"
+    "lastSync": "2026-12-01T02:57:27.397Z"
   }
 }
