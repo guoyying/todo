@@ -2999,30 +2999,15 @@
       "type": "task",
       "content": "让noc支撑下扫描器放通",
       "createdAt": "2026-11-25T07:39:27.381Z",
-      "updatedAt": "2026-12-01T00:46:16.224Z",
+      "updatedAt": "2026-12-01T08:11:29.604Z",
       "tags": [],
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-01T08:11:27.151Z",
       "dueTime": "",
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1793583076464"
-    },
-    {
-      "id": "mwyey3qc46qpr",
-      "type": "task",
-      "content": "审核报废的清单",
-      "createdAt": "2026-11-27T03:20:00.612Z",
-      "updatedAt": "2026-12-01T00:46:09.392Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1794280568144"
+      "listId": "list_1791867278425"
     },
     {
       "id": "mwyflwnxap6kh",
@@ -3068,21 +3053,6 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1794280568144"
-    },
-    {
-      "id": "mx40jh9e4n4ow",
-      "type": "task",
-      "content": "拆运单过一下",
-      "createdAt": "2026-12-01T01:23:20.738Z",
-      "updatedAt": "2026-12-01T01:23:24.187Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
     },
     {
       "id": "mx4bj8irhpn59",
@@ -3144,7 +3114,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796088188689",
+  "currentListId": "list_1794280568144",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6637,6 +6607,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-01T02:57:27.397Z"
+    "lastSync": "2026-12-01T06:31:30.734Z"
   }
 }
