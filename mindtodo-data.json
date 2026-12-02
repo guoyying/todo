@@ -3010,56 +3010,11 @@
       "listId": "list_1794280568144"
     },
     {
-      "id": "mx2ouupajm5eg",
-      "type": "task",
-      "content": "跟天河说下跳纤的事情",
-      "createdAt": "2026-11-30T03:08:29.806Z",
-      "updatedAt": "2026-12-02T00:47:31.736Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1794280568144"
-    },
-    {
-      "id": "mx4hl19fdw4ut",
-      "type": "task",
-      "content": "华为厂家巡检出来的补环",
-      "createdAt": "2026-12-01T09:20:26.787Z",
-      "updatedAt": "2026-12-02T00:47:33.928Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
-    },
-    {
       "id": "mx5f5ytw5fdo5",
       "type": "task",
       "content": "张说以机房维度退网",
       "createdAt": "2026-12-02T01:00:30.740Z",
       "updatedAt": "2026-12-02T01:00:30.740Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
-    },
-    {
-      "id": "mx5kq8cwhqoos",
-      "type": "task",
-      "content": "团支部的退团数据整理",
-      "createdAt": "2026-12-02T03:36:14.288Z",
-      "updatedAt": "2026-12-02T03:36:14.288Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3114,7 +3069,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796088188689",
+  "currentListId": "list_1793583076464",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
