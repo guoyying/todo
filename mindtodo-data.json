@@ -3025,41 +3025,11 @@
       "listId": "list_1796088188689"
     },
     {
-      "id": "mx6trafzb284x",
-      "type": "task",
-      "content": "打车申请",
-      "createdAt": "2026-12-03T00:36:46.367Z",
-      "updatedAt": "2026-12-03T00:36:46.367Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
-    },
-    {
       "id": "mx6v0omhyn75h",
       "type": "task",
       "content": "核查下黄埔的两个环是否真的要补",
       "createdAt": "2026-12-03T01:12:04.265Z",
       "updatedAt": "2026-12-03T01:12:04.265Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796088188689"
-    },
-    {
-      "id": "mx75v07f0p44b",
-      "type": "task",
-      "content": "安排排班表",
-      "createdAt": "2026-12-03T06:15:35.115Z",
-      "updatedAt": "2026-12-03T06:15:35.115Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3114,7 +3084,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796088188689",
+  "currentListId": "list_1793583076464",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6607,6 +6577,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-03T01:12:16.890Z"
+    "lastSync": "2026-12-03T06:16:08.059Z"
   }
 }
