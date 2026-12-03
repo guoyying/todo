@@ -2879,7 +2879,7 @@
       "type": "task",
       "content": "目前退网有个问题：我有几台设备都是PQ板或用户端SDH转O的，实际上并不在张的可为空间清单里。单靠我自己的力量其实并不能推动县分去做。我在想能不能借力。",
       "createdAt": "2026-11-02T09:15:47.517Z",
-      "updatedAt": "2026-12-02T00:47:27.503Z",
+      "updatedAt": "2026-12-03T00:35:21.245Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -2999,7 +2999,7 @@
       "type": "task",
       "content": "两个课题写个word",
       "createdAt": "2026-11-27T09:49:04.249Z",
-      "updatedAt": "2026-12-02T00:47:30.698Z",
+      "updatedAt": "2026-12-03T00:35:17.670Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3014,7 +3014,7 @@
       "type": "task",
       "content": "张说以机房维度退网",
       "createdAt": "2026-12-02T01:00:30.740Z",
-      "updatedAt": "2026-12-02T01:00:30.740Z",
+      "updatedAt": "2026-12-03T00:35:19.603Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3069,7 +3069,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1794280568144",
+  "currentListId": "list_1793583076464",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
