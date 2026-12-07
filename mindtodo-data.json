@@ -3029,7 +3029,7 @@
       "type": "task",
       "content": "看看算力可退设备",
       "createdAt": "2026-12-07T01:27:30.191Z",
-      "updatedAt": "2026-12-07T01:27:30.191Z",
+      "updatedAt": "2026-12-07T01:57:17.808Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3037,14 +3037,14 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mxclc3hzc098h",
       "type": "task",
       "content": "电话联系从化",
       "createdAt": "2026-12-07T01:27:37.655Z",
-      "updatedAt": "2026-12-07T01:27:37.655Z",
+      "updatedAt": "2026-12-07T01:57:20.683Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3052,14 +3052,14 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mxclcb27aay4e",
       "type": "task",
       "content": "看下0业务可退网那几台是怎么回事",
       "createdAt": "2026-12-07T01:27:47.455Z",
-      "updatedAt": "2026-12-07T01:27:47.455Z",
+      "updatedAt": "2026-12-07T01:57:23.246Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3067,14 +3067,14 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mxclch01rs8ay",
       "type": "task",
       "content": "联系荔湾-计划退网",
       "createdAt": "2026-12-07T01:27:55.153Z",
-      "updatedAt": "2026-12-07T01:27:55.153Z",
+      "updatedAt": "2026-12-07T01:57:26.025Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3082,14 +3082,14 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mxclf7jbx216j",
       "type": "task",
       "content": "拆运一体单",
       "createdAt": "2026-12-07T01:30:02.855Z",
-      "updatedAt": "2026-12-07T01:30:02.855Z",
+      "updatedAt": "2026-12-07T01:57:28.750Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3097,7 +3097,22 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1796608620516"
+    },
+    {
+      "id": "mxcmdo93zi5xj",
+      "type": "task",
+      "content": "资产盘点写报告",
+      "createdAt": "2026-12-07T01:56:50.823Z",
+      "updatedAt": "2026-12-07T01:57:30.992Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796608620516"
     }
   ],
   "taskLists": [
@@ -3113,6 +3128,13 @@
       "name": "仓库1201",
       "description": "",
       "createdAt": "2026-12-01T01:23:08.689Z",
+      "isDefault": false
+    },
+    {
+      "id": "list_1796608620516",
+      "name": "仓库1207",
+      "description": "",
+      "createdAt": "2026-12-07T01:57:00.516Z",
       "isDefault": false
     },
     {
@@ -6630,6 +6652,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-07T01:28:00.345Z"
+    "lastSync": "2026-12-07T01:56:33.577Z"
   }
 }
