@@ -3055,21 +3055,6 @@
       "listId": "list_1796608620516"
     },
     {
-      "id": "mxclch01rs8ay",
-      "type": "task",
-      "content": "联系荔湾-计划退网",
-      "createdAt": "2026-12-07T01:27:55.153Z",
-      "updatedAt": "2026-12-07T01:57:26.025Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796608620516"
-    },
-    {
       "id": "mxcmdo93zi5xj",
       "type": "task",
       "content": "资产盘点写报告",
@@ -6637,6 +6622,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-07T03:37:58.566Z"
+    "lastSync": "2026-12-07T06:21:14.939Z"
   }
 }
