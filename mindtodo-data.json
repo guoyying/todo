@@ -3068,6 +3068,51 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1796608620516"
+    },
+    {
+      "id": "mxdzd0eh2nsxh",
+      "type": "task",
+      "content": "网资一致性的工作",
+      "createdAt": "2026-12-08T00:48:01.097Z",
+      "updatedAt": "2026-12-08T00:48:01.097Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796608620516"
+    },
+    {
+      "id": "mxe0ghw0el5zz",
+      "type": "task",
+      "content": "越秀的资产卡片匹配一下吧",
+      "createdAt": "2026-12-08T01:18:43.344Z",
+      "updatedAt": "2026-12-08T05:05:35.132Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796608620516"
+    },
+    {
+      "id": "mxe8kff2f4kis",
+      "type": "task",
+      "content": "填写数字化三年规划",
+      "createdAt": "2026-12-08T05:05:43.694Z",
+      "updatedAt": "2026-12-08T05:05:43.694Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796608620516"
     }
   ],
   "taskLists": [
@@ -6607,6 +6652,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-07T08:10:57.624Z"
+    "lastSync": "2026-12-08T00:39:47.933Z"
   }
 }
