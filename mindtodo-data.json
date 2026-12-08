@@ -3040,36 +3040,6 @@
       "listId": "list_1791867278425"
     },
     {
-      "id": "mxcmdo93zi5xj",
-      "type": "task",
-      "content": "资产盘点写报告",
-      "createdAt": "2026-12-07T01:56:50.823Z",
-      "updatedAt": "2026-12-08T00:39:41.500Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796608620516"
-    },
-    {
-      "id": "mxd2mjcn7iu8b",
-      "type": "task",
-      "content": "跟进下ddf退网的",
-      "createdAt": "2026-12-07T09:31:38.231Z",
-      "updatedAt": "2026-12-08T00:39:41.084Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796608620516"
-    },
-    {
       "id": "mxdzd0eh2nsxh",
       "type": "task",
       "content": "网资一致性的工作",
@@ -6637,6 +6607,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-08T05:06:31.209Z"
+    "lastSync": "2026-12-08T07:07:20.320Z"
   }
 }
