@@ -2879,7 +2879,7 @@
       "type": "task",
       "content": "目前退网有个问题：我有几台设备都是PQ板或用户端SDH转O的，实际上并不在张的可为空间清单里。单靠我自己的力量其实并不能推动县分去做。我在想能不能借力。",
       "createdAt": "2026-11-02T09:15:47.517Z",
-      "updatedAt": "2026-12-07T00:52:17.936Z",
+      "updatedAt": "2026-12-08T00:39:36.639Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -2999,7 +2999,7 @@
       "type": "task",
       "content": "张说以机房维度退网",
       "createdAt": "2026-12-02T01:00:30.740Z",
-      "updatedAt": "2026-12-07T00:52:15.095Z",
+      "updatedAt": "2026-12-08T00:39:38.551Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3044,7 +3044,7 @@
       "type": "task",
       "content": "资产盘点写报告",
       "createdAt": "2026-12-07T01:56:50.823Z",
-      "updatedAt": "2026-12-07T01:57:30.992Z",
+      "updatedAt": "2026-12-08T00:39:41.500Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3059,7 +3059,7 @@
       "type": "task",
       "content": "跟进下ddf退网的",
       "createdAt": "2026-12-07T09:31:38.231Z",
-      "updatedAt": "2026-12-07T09:31:38.231Z",
+      "updatedAt": "2026-12-08T00:39:41.084Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3114,7 +3114,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1793583076464",
+  "currentListId": "list_1796608620516",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
