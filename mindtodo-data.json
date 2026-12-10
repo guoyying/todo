@@ -3098,6 +3098,66 @@
       "isList": true,
       "subtasks": [],
       "listId": "list_1796608620516"
+    },
+    {
+      "id": "mxgu4lndn0p63",
+      "type": "task",
+      "content": "联系天河和海珠，补环的事情",
+      "createdAt": "2026-12-10T00:44:49.177Z",
+      "updatedAt": "2026-12-10T00:50:19.179Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796863797015"
+    },
+    {
+      "id": "mxgu4raq3k3wa",
+      "type": "task",
+      "content": "联系施工队",
+      "createdAt": "2026-12-10T00:44:56.498Z",
+      "updatedAt": "2026-12-10T00:50:22.029Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796863797015"
+    },
+    {
+      "id": "mxgu6arstgw70",
+      "type": "task",
+      "content": "过拆运单",
+      "createdAt": "2026-12-10T00:46:08.392Z",
+      "updatedAt": "2026-12-10T00:50:24.185Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796863797015"
+    },
+    {
+      "id": "mxgu8g56vyipu",
+      "type": "task",
+      "content": "把退网退网中未闭环的纳入目标里",
+      "createdAt": "2026-12-10T00:47:48.666Z",
+      "updatedAt": "2026-12-10T00:50:26.997Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796863797015"
     }
   ],
   "taskLists": [
@@ -3120,6 +3180,13 @@
       "name": "仓库1207",
       "description": "",
       "createdAt": "2026-12-07T01:57:00.516Z",
+      "isDefault": false
+    },
+    {
+      "id": "list_1796863797015",
+      "name": "仓库1210",
+      "description": "",
+      "createdAt": "2026-12-10T00:49:57.015Z",
       "isDefault": false
     },
     {
