@@ -3104,10 +3104,10 @@
       "type": "task",
       "content": "联系天河和海珠，补环的事情",
       "createdAt": "2026-12-10T00:44:49.177Z",
-      "updatedAt": "2026-12-10T00:50:19.179Z",
+      "updatedAt": "2026-12-10T01:19:17.147Z",
       "tags": [],
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-10T01:19:17.147Z",
       "dueTime": "",
       "unknown": false,
       "isList": true,
@@ -6704,6 +6704,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-10T00:50:34.066Z"
+    "lastSync": "2026-12-10T00:50:52.061Z"
   }
 }
