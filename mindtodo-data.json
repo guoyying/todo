@@ -3130,36 +3130,6 @@
       "listId": "list_1796863797015"
     },
     {
-      "id": "mxgu8g56vyipu",
-      "type": "task",
-      "content": "把退网退网中未闭环的纳入目标里",
-      "createdAt": "2026-12-10T00:47:48.666Z",
-      "updatedAt": "2026-12-10T00:50:26.997Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796863797015"
-    },
-    {
-      "id": "mxgw0mtd1gmoa",
-      "type": "task",
-      "content": "看下周工什么系统端口占用对不上的问题",
-      "createdAt": "2026-12-10T01:37:43.297Z",
-      "updatedAt": "2026-12-10T01:37:43.297Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796863797015"
-    },
-    {
       "id": "mxgyb4qzxks9x",
       "type": "task",
       "content": "三张网安单：\n1、14号之前4a账号稽核\n2、18号前省SOC扫描\n3、22号前完成漏洞整改",
@@ -3219,7 +3189,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796608620516",
+  "currentListId": "list_1796863797015",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6712,6 +6682,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-10T02:56:04.685Z"
+    "lastSync": "2026-12-10T02:58:21.514Z"
   }
 }
