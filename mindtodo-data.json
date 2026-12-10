@@ -599,7 +599,7 @@
       "organizedAt": "2026-07-09T10:21:15.138Z",
       "createdAt": "2026-06-15T01:19:36.003Z",
       "updatedAt": "2026-07-09T10:21:15.138Z",
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "organization": {
         "goal": "【进行中】重构获取端子信息的逻辑，预计优化后每单可节省时间25%\n【已完成】修复了Excel格式兼容问题\n【行动】建立问题共享表，方便同步问题状态和解决进度；新建工程验收，配合RPA测试\n【成效】清晰展现问题解决流程，避免聊天工具消息轰炸，关键信息难从聊天记录找",
         "goalWeeks": "",
@@ -634,7 +634,7 @@
       "organizedAt": "2026-07-09T10:22:12.516Z",
       "createdAt": "2026-05-26T01:44:46.898Z",
       "updatedAt": "2026-07-09T10:22:12.516Z",
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "organization": {
         "goal": "参加二阶段all in ai评审",
         "goalWeeks": "[{\"content\":\"参加二阶段all in ai评审\",\"week\":{\"start\":\"2026-07-05T16:00:00.000Z\",\"end\":\"2026-07-11T16:00:00.000Z\",\"label\":\"3天前 - 刚刚\"}}]",
@@ -755,7 +755,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-07-31T02:46:33.915Z"
     },
     {
@@ -805,7 +805,7 @@
       "organizedAt": "2026-07-27T00:04:12.435Z",
       "createdAt": "2026-07-23T09:36:35.135Z",
       "updatedAt": "2026-07-27T00:04:12.435Z",
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "organization": {
         "goal": "260622-0626【行动】关注中山四、七星岗等机楼设备业务情况。【成果】尚无很多设备可退\n跟进处理省公司下发长途无业务清单（206个设备）；\n【行动】梳理零业务网元：周一/白云1、天河9，共10；\n【行动与交付品】完成约550个低效传输设备的业务信息整理与处理建议输出\n梳理可退清单17个\n引入数字化手段开发工具，覆盖设备核查、退网进度记录。实现退网全流程可追踪、可管控，有效提升流程规范性、数据准确率和协同效率\n【crm进度】## 🛠️ CRM核查 ### “时间轴” - **动作**：不要从零规划。先问自己：“我最希望CRM在**哪一天**能跑通某个功能（比如录入第一个客户）？” 然后从那天**倒推**：  | 时间节点 | 目标 | |:----:|:----:| | 7.15 | 完成核查 |  处理建议： > 1. 已退网->不用处理； > 2. 在用，已转虚拟网元或资源退网->不用处理； > 3. 在用，挂设备->核查设备现场情况（关电/在用/拆除），对于关电/拆除情况，下一步迁转到虚拟网元\n本周整理可退网设备xx个，并联系县分及时上单\n三码工单处理",
         "goalWeeks": "[{\"content\":\"260622-0626【行动】关注中山四、七星岗等机楼设备业务情况。【成果】尚无很多设备可退\",\"week\":{\"start\":\"2026-06-21T16:00:00.000Z\",\"end\":\"2026-06-27T16:00:00.000Z\",\"label\":\"3天前 - 刚刚\"}},{\"content\":\"跟进处理省公司下发长途无业务清单（206个设备）；\",\"week\":{\"start\":\"2026-06-14T16:00:00.000Z\",\"end\":\"2026-06-20T16:00:00.000Z\",\"label\":\"2026/6/15 - 4天前\"}},{\"content\":\"【行动】梳理零业务网元：周一/白云1、天河9，共10；\",\"week\":{\"start\":\"2026-07-05T16:00:00.000Z\",\"end\":\"2026-07-11T16:00:00.000Z\",\"label\":\"15小时前 - 刚刚\"}},{\"content\":\"【行动与交付品】完成约550个低效传输设备的业务信息整理与处理建议输出\",\"week\":{\"start\":\"2026-05-31T16:00:00.000Z\",\"end\":\"2026-06-06T16:00:00.000Z\",\"label\":\"2026/6/1 - 2026/6/7\"}},{\"content\":\"梳理可退清单17个\",\"week\":{\"start\":\"2026-07-19T16:00:00.000Z\",\"end\":\"2026-07-25T16:00:00.000Z\",\"label\":\"3天前 - 刚刚\"}},{\"content\":\"本周整理可退网设备xx个，并联系县分及时上单\\n三码工单处理\",\"week\":{\"start\":\"2026-07-26T16:00:00.000Z\",\"end\":\"2026-08-01T16:00:00.000Z\",\"label\":\"8小时前 - 刚刚\"}}]",
@@ -840,7 +840,7 @@
       "organizedAt": "2026-07-27T00:07:16.833Z",
       "createdAt": "2026-07-23T23:56:24.200Z",
       "updatedAt": "2026-07-27T00:07:16.833Z",
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "organization": {
         "goal": "过单、邮件通知施工方实施17张拆运单\n【行动】参加资产卡片归属讨论会议，明确了传输专业资产归属规则及部分资产认定结果。\n拆运一体邮件通知施工实施单20个",
         "goalWeeks": "[{\"content\":\"过单、邮件通知施工方实施17张拆运单\",\"week\":{\"start\":\"2026-07-05T16:00:00.000Z\",\"end\":\"2026-07-11T16:00:00.000Z\",\"label\":\"3天前 - 刚刚\"}},{\"content\":\"【行动】参加资产卡片归属讨论会议，明确了传输专业资产归属规则及部分资产认定结果。\",\"week\":{\"start\":\"2026-07-19T16:00:00.000Z\",\"end\":\"2026-07-25T16:00:00.000Z\",\"label\":\"2天前 - 刚刚\"}},{\"content\":\"拆运一体邮件通知施工实施单20个\",\"week\":{\"start\":\"2026-07-19T16:00:00.000Z\",\"end\":\"2026-07-25T16:00:00.000Z\",\"label\":\"2026/7/20 - 1天前\"}}]",
@@ -928,7 +928,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-07-28T02:12:47.469Z"
     },
     {
@@ -981,7 +981,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms41zu6i76dxm",
@@ -1066,7 +1066,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms4bel0o5rv23",
@@ -1098,7 +1098,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms4bwsn3kj2rh",
@@ -1115,7 +1115,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms4eqd2nrn7gd",
@@ -1132,7 +1132,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms4ex0j0597y5",
@@ -1166,7 +1166,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms4jf4ebmybb4",
@@ -1251,7 +1251,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms5jphph3mm7w",
@@ -1268,7 +1268,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms5q6kpc8ta78",
@@ -1285,7 +1285,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms5qmino7w03r",
@@ -1302,7 +1302,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms6ubw2wdqqru",
@@ -1319,7 +1319,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms6vtukmgpvhy",
@@ -1336,7 +1336,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms6vz8x9r77be",
@@ -1353,7 +1353,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms6zriio2mrhx",
@@ -1371,7 +1371,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms886f5fpxnzm",
@@ -1388,7 +1388,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms8alwmznhw79",
@@ -1405,7 +1405,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms8lmb1bgahub",
@@ -1439,7 +1439,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "ms8nnp3ra876t",
@@ -1473,7 +1473,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mscj9p9gg2l3d",
@@ -1507,7 +1507,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msec0xp7teve3",
@@ -1524,7 +1524,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msfmf15wfgsp9",
@@ -1541,7 +1541,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msfmhw62i2lrq",
@@ -1558,7 +1558,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msfsdcvmh1bwm",
@@ -1575,7 +1575,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msfxeigt6yo4j",
@@ -1591,7 +1591,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-08-06T00:28:09.079Z"
     },
     {
@@ -1609,7 +1609,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msgsntgw4nnu6",
@@ -1627,7 +1627,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msgsoa10fouz4",
@@ -1644,7 +1644,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msgsr2bftc8ju",
@@ -1661,7 +1661,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msgxto1ujaqry",
@@ -1678,7 +1678,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msh7yqlpvqt0b",
@@ -1695,7 +1695,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msil1i4azbe6v",
@@ -1712,7 +1712,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msinwqidbfpnn",
@@ -1729,7 +1729,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msmk1t183kezi",
@@ -1746,7 +1746,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msmk8gs2jyppl",
@@ -1763,7 +1763,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msmu3fsfbsy6x",
@@ -1780,7 +1780,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msnxq7aiv0e3z",
@@ -1797,7 +1797,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msnxqqyir64y3",
@@ -1814,7 +1814,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msnxrqfcm12ox",
@@ -1831,7 +1831,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mso2ekjzx5bnf",
@@ -1848,7 +1848,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mso3r2k4gxsem",
@@ -1865,7 +1865,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msoi57f8isic8",
@@ -1881,7 +1881,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-08-11T23:39:29.427Z"
     },
     {
@@ -1898,7 +1898,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-08-12T06:20:07.137Z"
     },
     {
@@ -1916,7 +1916,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mspmsgw60fzxd",
@@ -1933,7 +1933,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msppnhna0fupf",
@@ -1950,7 +1950,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msppspp46p1qf",
@@ -1967,7 +1967,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msqu3pi8azl9c",
@@ -1985,7 +1985,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msr5dfo3jvk28",
@@ -2002,7 +2002,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mss7wtay1x87m",
@@ -2019,7 +2019,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mssait13v7agz",
@@ -2036,7 +2036,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mssd4ueih5uev",
@@ -2053,7 +2053,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mswjlpkdnj8yn",
@@ -2070,7 +2070,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mswkeqe7710xp",
@@ -2087,7 +2087,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mswknn27nj29o",
@@ -2104,7 +2104,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mswudtiptqar2",
@@ -2121,7 +2121,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msww7ptpctgsp",
@@ -2138,7 +2138,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msxwh7mgb05p2",
@@ -2155,7 +2155,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msy1tm0k2ov7e",
@@ -2173,7 +2173,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msy3hiyzfwyc8",
@@ -2190,7 +2190,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msycicq4pcp6b",
@@ -2207,7 +2207,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msyfuy9pax9wd",
@@ -2224,7 +2224,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msyfyrmlf5sg3",
@@ -2241,7 +2241,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "msyi9jzcdaa3t",
@@ -2258,7 +2258,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt0wp7utsgc8t",
@@ -2275,7 +2275,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt2obl7xx1aui",
@@ -2293,7 +2293,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt3q73j2mlam6",
@@ -2309,7 +2309,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464",
+      "listId": "list_1796608620516",
       "doneAt": "2026-08-24T01:29:20.666Z"
     },
     {
@@ -2327,7 +2327,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt6ollshlj8ol",
@@ -2344,7 +2344,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt7wax0hn69fu",
@@ -2362,7 +2362,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt7y8rctp0fep",
@@ -2379,7 +2379,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt8gm9grlfeow",
@@ -2396,7 +2396,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt9d8glnahivt",
@@ -2414,7 +2414,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt9dbtat57oz5",
@@ -2431,7 +2431,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt9du37pnk7ie",
@@ -2448,7 +2448,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mt9vulnlrvejt",
@@ -2465,7 +2465,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtatvswtcjlii",
@@ -2483,7 +2483,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtb8dt98f03ol",
@@ -2501,7 +2501,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtcmes38bhuyq",
@@ -2519,7 +2519,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtcra67u741wi",
@@ -2536,7 +2536,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtgrhebn9chp9",
@@ -2553,7 +2553,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtgukqeu97nt1",
@@ -2570,7 +2570,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mth27ar9dgds3",
@@ -2587,7 +2587,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mthxrza9g5eqr",
@@ -2604,7 +2604,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mti00obvr3763",
@@ -2621,7 +2621,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mti12uhgjyiqg",
@@ -2639,7 +2639,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mti184lvwdymo",
@@ -2657,7 +2657,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mti4lg4edlsyl",
@@ -2674,7 +2674,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtiaerfnq1hqj",
@@ -2691,7 +2691,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mticd7amx2gat",
@@ -2708,7 +2708,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtievagwhe4m3",
@@ -2725,7 +2725,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtifxpvrmkvgi",
@@ -2742,7 +2742,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtkvf18yyj97o",
@@ -2759,7 +2759,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtl4ybxybj2wq",
@@ -2776,7 +2776,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtqmdiqzu3u91",
@@ -2793,7 +2793,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtqp2l3vuq9a0",
@@ -2810,7 +2810,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mtwlog9mxmv6a",
@@ -2827,7 +2827,7 @@
       "unknown": false,
       "isList": false,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1796608620516"
     },
     {
       "id": "mu9ko4fdsmo4x",
@@ -2879,15 +2879,15 @@
       "type": "task",
       "content": "目前退网有个问题：我有几台设备都是PQ板或用户端SDH转O的，实际上并不在张的可为空间清单里。单靠我自己的力量其实并不能推动县分去做。我在想能不能借力。",
       "createdAt": "2026-11-02T09:15:47.517Z",
-      "updatedAt": "2026-12-10T00:50:36.880Z",
+      "updatedAt": "2026-12-10T02:57:33.601Z",
       "tags": [],
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-10T02:57:30.813Z",
       "dueTime": "",
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1793583076464"
+      "listId": "list_1791867278425"
     },
     {
       "id": "mwa56v7voge2l",
@@ -2999,15 +2999,15 @@
       "type": "task",
       "content": "张说以机房维度退网",
       "createdAt": "2026-12-02T01:00:30.740Z",
-      "updatedAt": "2026-12-10T00:50:38.754Z",
+      "updatedAt": "2026-12-10T02:57:42.169Z",
       "tags": [],
-      "done": false,
-      "doneAt": null,
+      "done": true,
+      "doneAt": "2026-12-10T02:57:39.967Z",
       "dueTime": "",
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796088188689"
+      "listId": "list_1791867278425"
     },
     {
       "id": "mxclbxqnj8h70",
@@ -3177,20 +3177,6 @@
   ],
   "taskLists": [
     {
-      "id": "list_1793583076464",
-      "name": "仓库1102",
-      "description": "",
-      "createdAt": "2026-11-02T01:31:16.464Z",
-      "isDefault": false
-    },
-    {
-      "id": "list_1796088188689",
-      "name": "仓库1201",
-      "description": "",
-      "createdAt": "2026-12-01T01:23:08.689Z",
-      "isDefault": false
-    },
-    {
       "id": "list_1796608620516",
       "name": "仓库1207",
       "description": "",
@@ -3233,7 +3219,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796863797015",
+  "currentListId": "list_1796608620516",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6726,6 +6712,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-10T02:43:45.071Z"
+    "lastSync": "2026-12-10T02:56:04.685Z"
   }
 }
