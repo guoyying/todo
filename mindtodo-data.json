@@ -3104,25 +3104,25 @@
       "type": "task",
       "content": "联系天河和海珠，补环的事情",
       "createdAt": "2026-12-10T00:44:49.177Z",
-      "updatedAt": "2026-12-10T01:19:17.147Z",
+      "updatedAt": "2026-12-10T02:55:51.743Z",
       "tags": [],
-      "done": true,
-      "doneAt": "2026-12-10T01:19:17.147Z",
+      "done": false,
+      "doneAt": null,
       "dueTime": "",
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796863797015"
+      "listId": "list_1796871339809"
     },
     {
       "id": "mxgu4raq3k3wa",
       "type": "task",
       "content": "联系施工队",
       "createdAt": "2026-12-10T00:44:56.498Z",
-      "updatedAt": "2026-12-10T01:39:17.963Z",
+      "updatedAt": "2026-12-10T02:54:21.228Z",
       "tags": [],
-      "done": true,
-      "doneAt": "2026-12-10T01:39:17.963Z",
+      "done": false,
+      "doneAt": null,
       "dueTime": "",
       "unknown": false,
       "isList": true,
@@ -3202,6 +3202,13 @@
       "name": "仓库1210",
       "description": "",
       "createdAt": "2026-12-10T00:49:57.015Z",
+      "isDefault": false
+    },
+    {
+      "id": "list_1796871339809",
+      "name": "仓库1211",
+      "description": "",
+      "createdAt": "2026-12-10T02:55:39.809Z",
       "isDefault": false
     },
     {
@@ -6719,6 +6726,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-10T02:29:09.994Z"
+    "lastSync": "2026-12-10T02:43:45.071Z"
   }
 }
