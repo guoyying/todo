@@ -3104,7 +3104,22 @@
       "type": "task",
       "content": "大表格怎么办？",
       "createdAt": "2026-12-11T01:09:27.466Z",
-      "updatedAt": "2026-12-11T01:09:27.466Z",
+      "updatedAt": "2026-12-11T09:01:44.718Z",
+      "tags": [],
+      "done": true,
+      "doneAt": "2026-12-11T09:01:42.552Z",
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1791867278425"
+    },
+    {
+      "id": "mxisncyll5xy5",
+      "type": "task",
+      "content": "资产盘点报告看下啥情况",
+      "createdAt": "2026-12-11T09:38:57.501Z",
+      "updatedAt": "2026-12-11T09:38:57.501Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3112,7 +3127,22 @@
       "unknown": false,
       "isList": true,
       "subtasks": [],
-      "listId": "list_1796871339809"
+      "listId": "list_1796863797015"
+    },
+    {
+      "id": "mxist6tfa7xa9",
+      "type": "task",
+      "content": "越秀资产盘点看下",
+      "createdAt": "2026-12-11T09:43:29.475Z",
+      "updatedAt": "2026-12-11T09:43:29.475Z",
+      "tags": [],
+      "done": false,
+      "doneAt": null,
+      "dueTime": "",
+      "unknown": false,
+      "isList": true,
+      "subtasks": [],
+      "listId": "list_1796863797015"
     }
   ],
   "taskLists": [
@@ -3159,7 +3189,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796608620516",
+  "currentListId": "list_1796863797015",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6652,6 +6682,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-11T07:53:10.387Z"
+    "lastSync": "2026-12-11T07:54:42.202Z"
   }
 }
