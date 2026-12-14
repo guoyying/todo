@@ -3070,21 +3070,6 @@
       "listId": "list_1791867278425"
     },
     {
-      "id": "mxehp5nsix94m",
-      "type": "task",
-      "content": "省soc扫描、漏洞处理",
-      "createdAt": "2026-12-08T09:21:20.872Z",
-      "updatedAt": "2026-12-14T00:46:58.552Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796608620516"
-    },
-    {
       "id": "mxgyb4qzxks9x",
       "type": "task",
       "content": "三张网安单：\n2、18号前省SOC扫描\n3、22号前完成漏洞整改",
@@ -3120,21 +3105,6 @@
       "content": "资产盘点报告看下啥情况",
       "createdAt": "2026-12-11T09:38:57.501Z",
       "updatedAt": "2026-12-14T00:47:01.804Z",
-      "tags": [],
-      "done": false,
-      "doneAt": null,
-      "dueTime": "",
-      "unknown": false,
-      "isList": true,
-      "subtasks": [],
-      "listId": "list_1796863797015"
-    },
-    {
-      "id": "mxmk6v44cqbcx",
-      "type": "task",
-      "content": "上午烦心事梳理：放到teleAgent。附加：或者自己做个学习计划，这样有依托。",
-      "createdAt": "2026-12-14T00:53:15.652Z",
-      "updatedAt": "2026-12-14T00:54:58.026Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3189,7 +3159,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796608620516",
+  "currentListId": "list_1796871339809",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -6682,6 +6652,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-11T07:54:42.202Z"
+    "lastSync": "2026-12-14T05:13:04.811Z"
   }
 }
