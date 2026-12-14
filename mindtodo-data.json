@@ -3044,7 +3044,7 @@
       "type": "task",
       "content": "网资一致性的工作",
       "createdAt": "2026-12-08T00:48:01.097Z",
-      "updatedAt": "2026-12-11T00:42:21.144Z",
+      "updatedAt": "2026-12-14T00:46:57.962Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3074,7 +3074,7 @@
       "type": "task",
       "content": "省soc扫描、漏洞处理",
       "createdAt": "2026-12-08T09:21:20.872Z",
-      "updatedAt": "2026-12-11T00:42:21.783Z",
+      "updatedAt": "2026-12-14T00:46:58.552Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3087,9 +3087,9 @@
     {
       "id": "mxgyb4qzxks9x",
       "type": "task",
-      "content": "三张网安单：\n1、14号之前4a账号稽核\n2、18号前省SOC扫描\n3、22号前完成漏洞整改",
+      "content": "三张网安单：\n2、18号前省SOC扫描\n3、22号前完成漏洞整改",
       "createdAt": "2026-12-10T02:41:52.331Z",
-      "updatedAt": "2026-12-11T00:42:26.629Z",
+      "updatedAt": "2026-12-14T05:12:53.981Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3119,7 +3119,7 @@
       "type": "task",
       "content": "资产盘点报告看下啥情况",
       "createdAt": "2026-12-11T09:38:57.501Z",
-      "updatedAt": "2026-12-11T09:38:57.501Z",
+      "updatedAt": "2026-12-14T00:47:01.804Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3130,11 +3130,11 @@
       "listId": "list_1796863797015"
     },
     {
-      "id": "mxist6tfa7xa9",
+      "id": "mxmk6v44cqbcx",
       "type": "task",
-      "content": "越秀资产盘点看下",
-      "createdAt": "2026-12-11T09:43:29.475Z",
-      "updatedAt": "2026-12-11T09:43:29.475Z",
+      "content": "上午烦心事梳理：放到teleAgent。附加：或者自己做个学习计划，这样有依托。",
+      "createdAt": "2026-12-14T00:53:15.652Z",
+      "updatedAt": "2026-12-14T00:54:58.026Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3189,7 +3189,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796863797015",
+  "currentListId": "list_1796608620516",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
