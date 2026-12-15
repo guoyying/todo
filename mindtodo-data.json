@@ -3072,9 +3072,9 @@
     {
       "id": "mxgyb4qzxks9x",
       "type": "task",
-      "content": "三张网安单：\n2、18号前省SOC扫描\n3、22号前完成漏洞整改",
+      "content": "三张网安单：\n2、18号前省SOC扫描\n3、22号前完成漏洞整改\n4、25号前完成EDR安装整改",
       "createdAt": "2026-12-10T02:41:52.331Z",
-      "updatedAt": "2026-12-15T00:46:03.419Z",
+      "updatedAt": "2026-12-15T07:43:49.046Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3174,7 +3174,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796608620516",
+  "currentListId": "list_1796863797015",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
@@ -5333,6 +5333,16 @@
   ],
   "knowledgeBase": [
     {
+      "id": "mrn22kdgzu3o44x2ij",
+      "content": "奥普泰交换机\n- show ? 会展示可以用的指令\n- config t进入配置模式后，输入show ?也可以展示该模式下可用的指令\n\nshow ip arp | include 701\n先输入config t 进入配置模式。可以展示vlan 为701的所有ip和对应mac\n\n- show running-config\n可以展示access-list策略、vlan下的ip",
+      "tags": [
+        "网安",
+        "奥普泰交换机指令"
+      ],
+      "createdAt": "2026-07-16T05:15:34.180Z",
+      "updatedAt": "2026-12-15T03:23:12.346Z"
+    },
+    {
       "id": "mt9to5zvs8x3w45rpga",
       "content": "OTN设备屏蔽端口告警：找到端口的第一个，就有R_LOS",
       "tags": [
@@ -5365,16 +5375,6 @@
       ],
       "createdAt": "2026-08-10T00:46:58.826Z",
       "updatedAt": "2026-08-10T00:46:58.826Z"
-    },
-    {
-      "id": "mrn22kdgzu3o44x2ij",
-      "content": "奥普泰交换机\n- show ? 会展示可以用的指令\n- config t进入配置模式后，输入show ?也可以展示该模式下可用的指令\n\nshow ip arp | include 701\n先输入config t 进入配置模式。可以展示vlan 为701的所有ip和对应mac\n\n- show running config\n可以展示access-list策略、vlan下的ip",
-      "tags": [
-        "网安",
-        "奥普泰交换机指令"
-      ],
-      "createdAt": "2026-07-16T05:15:34.180Z",
-      "updatedAt": "2026-12-15T03:21:03.759Z"
     },
     {
       "id": "msfdbpyjrcl7yfpkhps",
@@ -6667,6 +6667,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-15T00:46:09.386Z"
+    "lastSync": "2026-12-15T03:21:13.011Z"
   }
 }
