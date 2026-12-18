@@ -3044,7 +3044,7 @@
       "type": "task",
       "content": "网资一致性的工作",
       "createdAt": "2026-12-08T00:48:01.097Z",
-      "updatedAt": "2026-12-17T00:50:03.609Z",
+      "updatedAt": "2026-12-18T00:45:17.145Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3074,7 +3074,7 @@
       "type": "task",
       "content": "三张网安单：\n3、22号前完成漏洞整改\n4、25号前完成EDR安装整改",
       "createdAt": "2026-12-10T02:41:52.331Z",
-      "updatedAt": "2026-12-17T06:35:07.221Z",
+      "updatedAt": "2026-12-18T00:45:19.220Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -3137,7 +3137,7 @@
       "isDefault": false
     }
   ],
-  "currentListId": "list_1796608620516",
+  "currentListId": "list_1796863797015",
   "normalFeelings": [
     {
       "id": "mogx4tc0pxr8t",
