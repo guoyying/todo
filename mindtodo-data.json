@@ -3072,9 +3072,9 @@
     {
       "id": "mxgyb4qzxks9x",
       "type": "task",
-      "content": "三张网安单：\n3、22号前完成漏洞整改\n4、25号前完成EDR安装整改",
+      "content": "三张网安单：\n4、25号前完成EDR安装整改\n5、25号前完成服务器离线的事情",
       "createdAt": "2026-12-10T02:41:52.331Z",
-      "updatedAt": "2026-12-24T00:35:48.022Z",
+      "updatedAt": "2026-12-24T06:30:04.839Z",
       "tags": [],
       "done": false,
       "doneAt": null,
@@ -5264,7 +5264,7 @@
       "lastReminderTime": null,
       "active": true,
       "lastReminderTimes": {
-        "0": "2026-12-11T03:00:00.363Z"
+        "0": "2026-12-24T06:29:41.254Z"
       }
     },
     {
@@ -6630,6 +6630,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-17T06:35:19.715Z"
+    "lastSync": "2026-12-24T00:35:54.831Z"
   }
 }
