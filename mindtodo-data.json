@@ -5260,13 +5260,13 @@
   "knowledgeBase": [
     {
       "id": "mrn22kdgzu3o44x2ij",
-      "content": "奥普泰交换机\n- show ? 会展示可以用的指令\n- config t进入配置模式后，输入show ?也可以展示该模式下可用的指令\n\nshow ip arp | include 701\n先输入config t 进入配置模式。可以展示vlan 为701的所有ip和对应mac\n\n- show running-config\n可以展示access-list策略、vlan下的ip",
+      "content": "奥普泰交换机\n- show ? 会展示可以用的指令\n- config t进入配置模式后，输入show ?也可以展示该模式下可用的指令\n\nshow ip arp | include 701\n先输入config t 进入配置模式。可以展示vlan 为701的所有ip和对应mac\n\n- show running-config\n可以展示access-list策略、vlan下的ip\n\n- write\n保存指令",
       "tags": [
         "网安",
         "奥普泰交换机指令"
       ],
       "createdAt": "2026-07-16T05:15:34.180Z",
-      "updatedAt": "2026-12-15T03:23:12.346Z"
+      "updatedAt": "2026-12-31T08:54:35.959Z"
     },
     {
       "id": "mt9to5zvs8x3w45rpga",
@@ -6593,6 +6593,6 @@
     "username": "guoyying",
     "repo": "todo",
     "issue": "1",
-    "lastSync": "2026-12-31T07:12:01.681Z"
+    "lastSync": "2026-12-31T08:54:06.971Z"
   }
 }
